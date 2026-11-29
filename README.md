@@ -31,5 +31,5 @@ Every draft must be read against its ticket before anyone uses it. In a test of 
 ## Files
 - `server.py`: the MCP server
 - `tickets.json`: 8 invented tickets
-- `drafts/`: generated drafts (not committed)
-- `review_log.md`: my review notes (not committed)
+- `drafts/`: generated drafts 
+- `review_log.md`: my review notes 
