@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Zoom: no sound in meetings",
+    "status": "resolved",
+    "description": "User joins Zoom calls but cannot hear other participants. Speakers work in other apps.",
+    "resolution": "Zoom was using a disconnected USB headset. Selected the built-in speakers in Zoom audio settings and restarted Zoom."
+  },
+  {
+    "id": 2,
+    "title": "VPN won't connect",
+    "status": "resolved",
+    "description": "VPN client shows 'connection timed out' from home network. Works from the office.",
+    "resolution": "Home router was blocking the VPN port. Switched the client to TCP 443 in settings and reconnected successfully."
+  },
+  {
+    "id": 3,
+    "title": "New joiner needs Okta access",
+    "status": "open",
+    "description": "New starter begins Monday. Needs Okta account, MFA enrolment and access to the team's shared apps.",
+    "resolution": ""
+  },
+  {
+    "id": 4,
+    "title": "Password reset",
+    "status": "resolved",
+    "description": "User locked out after five failed login attempts and cannot access email.",
+    "resolution": "Verified identity through the approved manager check. Unlocked the account and issued a temporary password that must be changed at first login."
+  },
+  {
+    "id": 5,
+    "title": "Printer offline",
+    "status": "resolved",
+    "description": "Floor printer shows as offline on all laptops in the area.",
+    "resolution": "Printer had lost its IP address after a restart. Reserved a static IP in the router and re-added the printer on the affected laptops."
+  },
+  {
+    "id": 6,
+    "title": "Jamf app request",
+    "status": "open",
+    "description": "User requests installation of a design tool through the company device management portal. Licence approval pending.",
+    "resolution": ""
+  },
+  {
+    "id": 7,
+    "title": "Outlook calendar not syncing",
+    "status": "resolved",
+    "description": "Calendar entries from the phone do not appear on the laptop. Email works normally.",
+    "resolution": "Removed and re-added the mailbox profile in Outlook. Calendar sync resumed after a full sync."
+  },
+  {
+    "id": 8,
+    "title": "Laptop slow after macOS update",
+    "status": "resolved",
+    "description": "Laptop is slow for two days after a system update. Fan runs constantly.",
+    "resolution": "Spotlight was re-indexing after the update. Let it finish overnight and confirmed normal performance the next day."
+  }
+]
